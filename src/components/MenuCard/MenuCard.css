@@ -1,0 +1,49 @@
+.menu-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 12px 14px;
+    background-color: #ffffff;
+    border: 1px solid #e6dfd5;
+    border-radius: 14px;
+    text-align: left;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.menu-card:hover {
+    border-color: #d94e34;
+    box-shadow: 0 6px 16px rgba(31, 36, 40, 0.08);
+    transform: translateY(-2px);
+}
+
+.menu-card:active {
+    transform: translateY(0);
+}
+
+.menu-card-img {
+    width: 68px;
+    height: 68px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+    background-color: #f0ebe3;
+}
+
+.menu-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.menu-card-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2428;
+}
+
+.menu-card-price {
+    font-size: 14px;
+    font-weight: 500;
+    color: #d94e34;
+}

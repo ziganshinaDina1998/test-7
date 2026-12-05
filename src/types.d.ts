@@ -3,6 +3,7 @@ export interface MenuItem {
     name: string;
     price: number;
     image: string;
+    category: string;
 }
 
 export interface OrderItem {

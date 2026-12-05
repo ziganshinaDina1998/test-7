@@ -1,5 +1,5 @@
 import type {MenuItem} from "../../types";
-import MenuCard from "../MenuCard/MenuCard.tsx";
+import MenuSection from "../MenuSection/MenuSection.tsx";
 import './MenuList.css';
 
 interface Props {
@@ -8,20 +8,16 @@ interface Props {
 }
 
 const MenuList = ({items, onAdd}: Props) => {
+    const rolls = items.filter(item => item.category === 'rolls');
+    const drinks = items.filter(item => item.category === 'drinks');
+    const desserts = items.filter(item => item.category === 'desserts');
+
     return (
         <div className="panel menu-panel">
             <h2 className="panel-title">Add items</h2>
-            <div className="menu-grid">
-                {items.map(item => (
-                    <MenuCard
-                        key={item.id}
-                        name={item.name}
-                        price={item.price}
-                        image={item.image}
-                        onAdd={() => onAdd(item)}
-                    />
-                ))}
-            </div>
+            <MenuSection title="Rolls & Sushi" items={rolls} onAdd={onAdd} />
+            <MenuSection title="Drinks" items={drinks} onAdd={onAdd} />
+            <MenuSection title="Desserts" items={desserts} onAdd={onAdd} />
         </div>
     );
 };

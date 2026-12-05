@@ -7,10 +7,12 @@ import './OrderDetails.css';
 interface Props {
     items: OrderItem[];
     totalPrice: number;
+    onIncrease: (id: string) => void;
+    onDecrease: (id: string) => void;
     onRemove: (id: string) => void;
 }
 
-const OrderDetails = ({items, totalPrice, onRemove}: Props) => {
+const OrderDetails = ({items, totalPrice, onIncrease, onDecrease, onRemove}: Props) => {
     let orderContent: ReactNode = (
         <div className="order-empty">
             <p>Order is empty!</p>
@@ -28,6 +30,8 @@ const OrderDetails = ({items, totalPrice, onRemove}: Props) => {
                             name={item.name}
                             count={item.count}
                             total={item.price * item.count}
+                            onIncrease={() => onIncrease(item.id)}
+                            onDecrease={() => onDecrease(item.id)}
                             onRemove={() => onRemove(item.id)}
                         />
                     ))}

@@ -1,0 +1,57 @@
+.order-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px dashed #e3dcd2;
+}
+
+.order-row-name {
+    font-size: 15px;
+    font-weight: 500;
+    color: #1f2428;
+}
+
+.order-row-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.order-row-count {
+    font-size: 14px;
+    font-weight: 600;
+    color: #5c646c;
+    min-width: 28px;
+    text-align: right;
+}
+
+.order-row-price {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2428;
+    min-width: 74px;
+    text-align: right;
+}
+
+.order-remove-btn {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #f0cfc9;
+    border-radius: 8px;
+    background-color: #fff5f3;
+    color: #d94e34;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.order-remove-btn:hover {
+    background-color: #d94e34;
+    color: #ffffff;
+}
